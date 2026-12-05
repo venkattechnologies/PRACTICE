@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Academic Dashboard</title>
+<style>
+* {
+ box-sizing: border-box;
+}
+body {
+ margin: 0;
+ font-family: Arial, sans-serif;
+}
+/* OUTER GRID CONTAINER */
+.container {
+ display: grid;
+ grid-template-columns: 220px 1fr;
+ grid-template-rows: 80px 1fr 50px;
+ grid-template-areas:
+ "header header"
+ "sidebar main"
+ "footer footer";
+ gap: 10px;
+ min-height: 100vh;
+ padding: 10px;
+ background: #e2e8f0;
+}
+/* OUTER GRID ITEMS */
+.header {
+ grid-area: header;
+ background: #1d4ed8;
+ color: white;
+ padding: 15px;
+ text-align: center;
+ }
+.sidebar {
+ grid-area: sidebar;
+ background: #164e63;
+ color: white;
+ padding: 20px; }
+.sidebar div {
+ padding: 12px;
+ margin: 8px 0;
+ background: #0e7490;
+ border-radius: 5px; }
+/* NESTED GRID CONTAINER */
+.main {
+ grid-area: main;
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ grid-template-areas:
+ "profile profile"
+ "attendance cgpa"
+ "subjects announcements";
+ gap: 10px;
+ align-content: start; }
+/* INNER GRID ITEMS */
+.card {
+ padding: 20px;
+ border-radius: 8px;
+ text-align: center; }
+.profile {
+ grid-area: profile;
+ background: #bae6fd; }
+.attendance {
+ grid-area: attendance;
+ background: #bbf7d0; }
+.cgpa {
+ grid-area: cgpa;
+ background: #ddd6fe; }
+.subjects {
+ grid-area: subjects;
+ background: #fef3c7; }
+.announcements {
+ grid-area: announcements;
+ background: #fecaca; }
+.footer {
+ grid-area: footer;
+ background: #334155;
+ color: white;
+ text-align: center;
+ padding: 15px; }
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+ .container {
+ grid-template-columns: 1fr;
+ grid-template-rows: auto;
+ grid-template-areas:
+ "header"
+ "sidebar"
+ "main"
+ "footer";
+ }
+ .main {
+ grid-template-columns: 1fr;
+ grid-template-areas:
+ "profile"
+ "attendance"
+ "cgpa"
+ "subjects"
+ "announcements";
+ }
+}
+</style>
+</head>
+<body>
+<div class="container">
+ <header class="header">
+ <h2>KL UNIVERSITY</h2>
+ Student Academic Dashboard
+ </header>
+ <nav class="sidebar">
+ <h3>Navigation</h3>
+ <div>Dashboard</div>
+ <div>My Profile</div>
+ <div>Attendance</div>
+ <div>Results</div>
+ <div>Courses</div>
+ </nav>
+ <main class="main">
+ <section class="card profile">
+ <h2>Welcome, Student!</h2>
+ <p>Roll Number: 25XXXX</p>
+ <p>Department: CSE</p>
+ </section>
+ <section class="card attendance">
+ <h2>92%</h2>
+ <p>Attendance</p>
+ </section>
+ <section class="card cgpa">
+ <h2>8.5</h2>
+ <p>Current CGPA</p>
+ </section>
+ <section class="card subjects">
+ <h3>Subject Performance</h3>
+ <p>Full Stack - 90%</p>
+ <p>DBMS - 85%</p>
+ </section>
+ <section class="card announcements">
+ <h3>Announcements</h3>
+ <p>Upcoming Examinations</p>
+ <p>Assignment Submission</p>
+ </section>
+ </main>
+ <footer class="footer">
+ © 2026 KL University - All Rights Reserved
+ </footer>
+</div>
+</body>
+</html>

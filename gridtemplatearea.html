@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  grid-template-areas:
+    "header header header" 
+    "left content right"
+    "footer footer footer";
+  gap: 5px;
+}
+.header  { grid-area: header; }
+.left { grid-area: left; }
+.content { grid-area: content; }
+.right { grid-area: right; }
+.footer  { grid-area: footer; }
+.container div {
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+}
+.header, .footer { background: dodgerblue; color: white; }
+.left { background: teal; color: white; }
+.content { background: lightblue; }
+.right { background: lightgreen; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">HEADER</div>
+  <div class="left">leftBAR</div>
+ <div class="right">rightBAR</div>
+  <div class="content">MAIN CONTENT</div>
+  <div class="footer">FOOTER</div>
+</div>
+</body>
+</html>
