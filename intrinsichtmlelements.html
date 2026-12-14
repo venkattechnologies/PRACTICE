@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <h2 id="result">Hello Students</h2>
+       <button onclick="document.getElementById('result').textContent='Welcome!'">
+        Click Here
+       </button>
+       <p ondblclick="this.style.color='yellow'">
+ Double-click this paragraph.
+</p>
+<h2 onmouseover="this.style.color='blue'">
+ Move Mouse Here
+</h2>
+<h2 onmouseover="this.style.color='blue'"
+ onmouseout="this.style.color='black'">
+ Move Mouse Here
+</h2>
+<input type="text" onkeydown="showKey(event)">
+<p id="result"></p>
+<!-- <script>
+function showKey(event) {
+ document.getElementById("result").textContent =
+ "Key pressed: " + event.key;
+}
+</script> -->
+<select onchange="showCourse(this.value)">
+ <option value="">Select Course</option>
+ <option value="CSE">CSE</option>
+ <option value="ECE">ECE</option>
+ <option value="IT">IT</option>
+</select>
+<p id="result"></p>
+<script>
+function showCourse(course) {
+ document.getElementById("result").textContent =
+ "Selected Course: " + course;
+}
+</script>
+    
+    </body>
+</html>

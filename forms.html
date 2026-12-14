@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+<form id="signupForm">
+ <input id="name" placeholder="Enter your name">
+ <input id="email" placeholder="Enter your email">
+ <input id="password" type="password"
+ placeholder="Create a password">
+ <button type="submit">Submit</button>
+ <p id="message"></p>
+ </form>
+<script>
+const form = document.getElementById("signupForm");
+const message = document.getElementById("message");
+form.addEventListener("submit", function(event) {
+ event.preventDefault(); // Stop page refresh
+ const name = document.getElementById("name").value.trim();
+ const email = document.getElementById("email").value.trim();
+ const password = document.getElementById("password").value;
+ if (name === "" || email === "" || password === "") {
+ message.textContent = "Please fill in all fields.";
+ } else if (!email.includes("@") || !email.includes(".")) {
+ message.textContent = "Enter a valid email address.";
+ } else if (password.length < 8) {
+ message.textContent = "Password needs at least 8 characters.";
+ } else {
+ message.textContent = "Form submitted successfully!";
+ }
+});
+</script>
+    </body>
+</html>

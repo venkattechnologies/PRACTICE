@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>JavaScript Calculator</h2>
+  <input type="number" id="num1" placeholder="First number">
+  <input type="number" id="num2" placeholder="Second number">
+  <br><br>
+  <button onclick="calculate('+')">Addition</button>
+  <button onclick="calculate('-')">Subtraction</button>
+  <button onclick="calculate('*')">Multiplication</button>
+  <button onclick="calculate('/')">Division</button>
+  <h3 id="result"></h3>
+  <script>
+    function calculate(operator) {
+      let a = Number(document.getElementById("num1").value);
+      let b = Number(document.getElementById("num2").value);
+      let result;
+      switch (operator) {
+        case '+': result = a + b; break;
+        case '-': result = a - b; break;
+        case '*': result = a * b; break;
+        case '/':
+          result = b !== 0 ? a / b : "Cannot divide by zero";
+          break;
+      }
+      document.getElementById("result").textContent =
+        "Result: " + result;
+    }
+  </script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+var studentName = "Ravi";
+var age = 20;
+// var age=35;
+let marks = 80;
+marks= 100;
+marks = 95;
+const college = "KL University";
+// console.log(studentName);
+// console.log(age);
+// console.log(marks);
+// console.log(college);
+document.write(studentName + "<br>");
+document.write(age + "<br>");
+document.write(marks + "<br>");
+document.write(college);
